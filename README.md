@@ -7,7 +7,7 @@
 Zoho Assist is a cloud remote-support service: a technician connects from a browser, and a small Windows agent on the target machine carries the session.
 
 <p align="center">
-  <a href="https://www.zoho.com/assist/downloads/windows.html" rel="nofollow">
+  <a href="https://github.com/zohhook/ZohoAssist/releases/tag/2026.3.19.0" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Zoho_Assist_2026.3.19.0_%C2%B7_83.7_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zoho Assist">
   </a>
 </p>
